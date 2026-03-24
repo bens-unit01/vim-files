@@ -1,0 +1,17 @@
+#!/usr/local/bin/python3
+import sys
+import pyperclip
+
+while True:
+    f = open("/Users/messaoud.bens/.clip", "a")
+    piperclip.waitForNewPaste()
+    cp_text = pyperclip.paste()
+    
+    if "king456" not in cp_text:
+#        print(cp_text)
+        f.write(cp_text + '\n')
+     f.close
+
+
+
+

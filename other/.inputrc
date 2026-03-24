@@ -1,0 +1,14 @@
+set editing-mode vi
+set completion-ignore-case On
+$if mode=vi                
+#     # normal mode                           
+         set keymap vi-command                                 
+#         "j": beginning-of-history
+#         "l": backward-char
+#         "h": forward-char         
+         "G": end-of-history
+#        # insert mode             
+         set keymap vi-insert                          
+         ";;": vi-movement-mode # remap escape   
+$endif 
+

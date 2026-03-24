@@ -1,0 +1,6 @@
+imap ;; <esc> 
+set ignorecase
+let mapleader=','
+nnoremap <leader>d :bd<CR>  
+nnoremap <leader>w :w<CR>  
+

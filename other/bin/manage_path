@@ -1,0 +1,27 @@
+#!/c/Users/admin/bin/python27/python
+
+import sys
+
+#print len(sys.argv)
+
+with open("C:/Users/admin/.path") as f:
+    content = f.readlines()
+
+content = [x.strip() for x in content] 
+#print(content)
+if len(sys.argv) == 1:
+	indexed_string = " " 
+	index = 0
+# le cas de 'bm list' 
+	for x in content:
+		index += 1
+		print(str(index) + "- " + x)
+
+	print(indexed_string)
+else:
+	sys.stdout.write(content[int(sys.argv[1]) - 1])
+#	sys.stdout.flush()
+
+#sys.exit(0)
+
+
